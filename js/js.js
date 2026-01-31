@@ -103,6 +103,7 @@ function checkDst() {
     var from = new Date("2023/03/2");
     var to = new Date("2023/11/05");
     var check = new Date(currentDate);
+    console.log("Check: ", check);
 
     return check >= from && check <= to;
 }
@@ -142,6 +143,8 @@ function getTimeZoneDetails(offset, dst) {
     };
     let value = nd.toLocaleTimeString("en-US", options);
     let returnString = [value.split(" at ")[0], value.split(" at ")[1], offset];
+    console.log("returnString: ", returnString);
+    // setInterval(returnString, 1000);
     return returnString;
 }
 for (let i = 0; i < arr.length; i++) {
